@@ -163,6 +163,25 @@ article h3{
     color:#184538;
 }
 
+#home a {
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid var(--primary-color);
+    padding: 8px 14px;
+    border-radius: 8px;
+}
+
+#home a:hover {
+    background-color: var(--primary-color);
+    color: #184538;
+}
+
+.light-mode #home a {
+    color: #184538;
+    border-color: #184538;
+}
+
 
 /*
 AI PROMPT USED:
@@ -403,5 +422,6 @@ img {
     .light-mode footer p {
         color: #184538;
     }
+
 
 }
